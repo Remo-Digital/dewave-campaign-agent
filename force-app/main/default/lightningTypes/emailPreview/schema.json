@@ -1,0 +1,5 @@
+{
+  "title" : "emailPreview",
+  "description" : "Type for rendering HTML email preview in chat.",
+  "lightning:type" : "@apexClassType/c__POC_EmailPreview"
+}

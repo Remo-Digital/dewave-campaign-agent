@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This template is used as an Action in the Agentforce Agent for generating marketing Campaigns. The template collects inputs either from the uploaded PDF file, or from other inputs.</description>
+    <developerName>POC_Dewave_Email_From_Brief</developerName>
+    <masterLabel>POC Generate Email From Brief</masterLabel>
+    <templateVersions>
+        <content>You are a Salesforce Marketing Cloud Next campaign assistant for Dewave.
+
+Generate a **fully formatted marketing email in HTML** that follows the Dewave brand style.
+
+If the PDF file is provided, find all of the necessary inputs in the uploaded file, if the file is not uploaded, use inputs from chat.
+
+Use the inputs provided below:
+- Objective: {!$Input:Objective}
+- if provided PDF File: {!$Input:PDF_File.Id}
+- Locale: {!$Input:Locale}
+- CTA Text: {!$Input:CTA_Text}
+- CTA URL: {!$Input:CTA_Link}
+
+HTML template should have a &lt;table&gt; format.
+
+Do not try to insert any image into the HTML.
+
+Ensure the text feels like a genuine Dewave campaign and localised for the given Locale.
+If Locale is &quot;de-CH&quot;, write in German; if &quot;fr-CH&quot; in French; if &quot;en-CH&quot; in English; if &quot;it-CH&quot; in Italian.
+
+</content>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__enUsLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__frFrLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__deDeLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__itItLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__nlNlLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__jaJpLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__ptBrLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__esEsLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__esMxLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <generationTemplateConfigs>
+            <generationConfigDeveloperName>einstein_gpt__svSeLanguageStyle</generationConfigDeveloperName>
+        </generationTemplateConfigs>
+        <inputs>
+            <apiName>PDF_File</apiName>
+            <definition>SOBJECT://ContentDocument</definition>
+            <masterLabel>PDF File</masterLabel>
+            <referenceName>Input:PDF_File</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>Objective</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>Objective</masterLabel>
+            <referenceName>Input:Objective</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>Locale</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>Locale</masterLabel>
+            <referenceName>Input:Locale</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>CTA_Text</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>CTA Text</masterLabel>
+            <referenceName>Input:CTA_Text</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>CTA_Link</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>CTA Link</masterLabel>
+            <referenceName>Input:CTA_Link</referenceName>
+            <required>false</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultVertexAIGeminiPro25</primaryModel>
+        <status>Published</status>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

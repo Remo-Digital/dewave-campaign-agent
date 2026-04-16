@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Default</label>
+    <protected>false</protected>
+    <values>
+        <field>Brand_Key__c</field>
+        <value xsi:type="xsd:string">placeholder</value>
+    </values>
+    <values>
+        <field>Brand_URL__c</field>
+        <value xsi:type="xsd:string">https://www.dewave.ch</value>
+    </values>
+    <values>
+        <field>Company_Name__c</field>
+        <value xsi:type="xsd:string">Dewave</value>
+    </values>
+    <values>
+        <field>HTML_Component_Prefix__c</field>
+        <value xsi:type="xsd:string">emaiilTemplate</value>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Logo_URL__c</field>
+        <value xsi:type="xsd:string">https://www.dewave.ch/logo.svg</value>
+    </values>
+    <values>
+        <field>Named_Credential_API_Name__c</field>
+        <value xsi:type="xsd:string">MS_CMS_NC</value>
+    </values>
+    <values>
+        <field>Tooling_Named_Credential_API_Name__c</field>
+        <value xsi:type="xsd:string">SF_Tooling_NC</value>
+    </values>
+    <values>
+        <field>Workspace_DeveloperName__c</field>
+        <value xsi:type="xsd:string">POC_Marketing_Workspace</value>
+    </values>
+    <values>
+        <field>Workspace_ID__c</field>
+        <value xsi:type="xsd:string">CONFIGURE_WORKSPACE_ID</value>
+    </values>
+</CustomMetadata>
