@@ -1,8 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <types>
+        <members>AgentforceHTMLEmailGenerator</members>
+        <members>CampaignFlowLinkScheduler</members>
+        <members>CampaignMarketingFlowInvoker</members>
+        <members>CampaignMarketingFlowService</members>
+        <members>FlowBuilder</members>
+        <members>POC_EmailPreview</members>
+        <name>ApexClass</name>
+    </types>
+
+    <types>
+        <members>CMS_SF_AuthProvider</members>
+        <members>Tooling_Self</members>
+        <name>AuthProvider</name>
+    </types>
+
+    <types>
+        <members>Marketing_Studio_Config__mdt.Default</members>
+        <name>CustomMetadata</name>
+    </types>
+
+    <types>
+        <members>Marketing_Studio_Config__mdt</members>
+        <name>CustomObject</name>
+    </types>
+
+    <types>
+        <members>Campaign.Campaign_Language__c</members>
+        <members>Campaign.Email_Content_ID__c</members>
+        <members>Campaign.Email_HTML__c</members>
+        <members>Campaign.Marketing_Flow_ApiName__c</members>
+        <members>Campaign.Marketing_Flow_Id__c</members>
+        <members>Marketing_Studio_Config__mdt.Brand_Key__c</members>
+        <members>Marketing_Studio_Config__mdt.Brand_URL__c</members>
+        <members>Marketing_Studio_Config__mdt.Company_Name__c</members>
+        <members>Marketing_Studio_Config__mdt.HTML_Component_Prefix__c</members>
+        <members>Marketing_Studio_Config__mdt.Is_Active__c</members>
+        <members>Marketing_Studio_Config__mdt.Logo_URL__c</members>
+        <members>Marketing_Studio_Config__mdt.Named_Credential_API_Name__c</members>
+        <members>Marketing_Studio_Config__mdt.Tooling_Named_Credential_API_Name__c</members>
+        <members>Marketing_Studio_Config__mdt.Workspace_DeveloperName__c</members>
+        <members>Marketing_Studio_Config__mdt.Workspace_ID__c</members>
+        <name>CustomField</name>
+    </types>
+
+    <types>
+        <members>POC_Generate_And_Save_Campaign_Email</members>
+        <members>POC_Generate_Email_From_Campaign</members>
+        <members>POC_Generate_Email_Preview_From_Generated_HTML</members>
+        <name>Flow</name>
+    </types>
+
     <types>
         <members>POC_Dewave_Email_From_Brief</members>
         <name>GenAiPromptTemplate</name>
     </types>
+
+    <types>
+        <members>emailPreviewRenderer</members>
+        <name>LightningComponentBundle</name>
+    </types>
+
+    <types>
+        <members>emailPreview</members>
+        <name>LightningTypeBundle</name>
+    </types>
+
+    <types>
+        <members>MS_CMS_NC</members>
+        <members>SF_Tooling_NC</members>
+        <name>NamedCredential</name>
+    </types>
+
+    <types>
+        <members>Dewave_Campaign_Agent</members>
+        <name>PermissionSet</name>
+    </types>
+
+    <types>
+        <members>emaiilTemplate_Wrapper</members>
+        <name>StaticResource</name>
+    </types>
+
     <version>65.0</version>
 </Package>
