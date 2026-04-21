@@ -8,7 +8,7 @@
     </values>
     <values>
         <field>Brand_URL__c</field>
-        <value xsi:type="xsd:string">https://www.dewave.ch</value>
+        <value xsi:type="xsd:string">https://dewave.iundf.com/en/</value>
     </values>
     <values>
         <field>Company_Name__c</field>
@@ -24,7 +24,7 @@
     </values>
     <values>
         <field>Logo_URL__c</field>
-        <value xsi:type="xsd:string">https://www.dewave.ch/logo.svg</value>
+        <value xsi:type="xsd:string">https://dewave.iundf.com/IundF_DEWAVE_positiv.svg</value>
     </values>
     <values>
         <field>Named_Credential_API_Name__c</field>
@@ -36,10 +36,10 @@
     </values>
     <values>
         <field>Workspace_DeveloperName__c</field>
-        <value xsi:type="xsd:string">POC_Marketing_Workspace</value>
+        <value xsi:type="xsd:string">Default_Content_Workspace</value>
     </values>
     <values>
         <field>Workspace_ID__c</field>
-        <value xsi:type="xsd:string">CONFIGURE_WORKSPACE_ID</value>
+        <value xsi:type="xsd:string">0ZuHu0000022mW9KAI</value>
     </values>
 </CustomMetadata>

@@ -53,14 +53,10 @@ public class CampaignMarketingFlowInvoker {
     @future(callout=true)
     public static void createFlowAsync(Id campaignId) {
         try {
-            String flowId = CampaignMarketingFlowService.createFlowForCampaign(campaignId);
+            CampaignMarketingFlowService.createFlowForCampaign(campaignId);
 
-            FlowRecord f = [SELECT Id, Name, AssociatedRecordId
-            FROM FlowRecord
-            WHERE Id = :flowId];
-
-            f.AssociatedRecordId = campaignId;
-            update f;
+            // FlowRecord.Id != Tooling API Flow ID — link by ApiName instead
+            CampaignFlowLinkScheduler.runLinking();
         } catch (Exception e) {
             System.debug('Error creating marketing flow async: ' + e.getMessage());
         }

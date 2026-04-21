@@ -83,7 +83,7 @@ public class FlowBuilder {
         // ====== build main metadata map ======
         Map<String,Object> metadata = new Map<String,Object>();
 
-        metadata.put('apiVersion', 62.0);
+        metadata.put('apiVersion', 66.0);
         metadata.put('processType', processType);
         metadata.put('status', 'InvalidDraft');
         metadata.put('timeZoneSidKey', 'Europe/Berlin');
@@ -128,10 +128,6 @@ public class FlowBuilder {
                 'targetReference' => next
             });
         }
-
-        Map<String,Object> schedule = new Map<String,Object>();
-        schedule.put('frequency', 'OnActivate');
-        start.put('schedule', schedule);
 
         // key for Data Cloud
         start.put('triggerType', 'Segment');
@@ -265,7 +261,7 @@ public class FlowBuilder {
         }
 
         HttpRequest req = new HttpRequest();
-        req.setEndpoint('callout:' + cfg.Tooling_Named_Credential_API_Name__c + '/services/data/v62.0/tooling/sobjects/Flow');
+        req.setEndpoint('callout:' + cfg.Tooling_Named_Credential_API_Name__c + '/services/data/v66.0/tooling/sobjects/Flow');
         req.setMethod('POST');
         req.setHeader('Content-Type', 'application/json');
         req.setBody(JSON.serialize(body));
